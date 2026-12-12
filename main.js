@@ -156,7 +156,7 @@ try {
     const velocity=chassis.linvel();
     const speed=Math.hypot(velocity.x,velocity.z);
     const throttle=(keys.KeyW||keys.ArrowUp?1:0)-(keys.KeyS||keys.ArrowDown?1:0);
-    const steer=(keys.KeyA||keys.ArrowLeft?1:0)-(keys.KeyD||keys.ArrowRight?1:0);
+    const steer=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0);
     const handbrake=!!keys.Space;
     const boost=!!keys.ShiftLeft||!!keys.ShiftRight;
     while(accumulator>=fixed){
