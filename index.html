@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d13">
+  <title>BIMKA | Open Road Playground</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="game">
+    <div id="loading"><div class="loader"></div><strong>BIMKA</strong><span>Building your playground...</span></div>
+    <div id="hud">
+      <header class="topbar">
+        <a class="brand" href="./"><span class="brand-mark">B</span><span>BIMKA<small>PHYSICS PLAYGROUND</small></span></a>
+        <div class="top-status"><i></i> LIVE SIMULATION</div>
+      </header>
+      <section class="speed-card">
+        <div class="speed-line"><span id="speed">000</span><span class="unit">KM/H</span></div>
+        <div class="gear-line"><span id="gear">N</span><span id="drive-state">PARKED</span></div>
+      </section>
+      <section class="help-card">
+        <div class="help-title">CONTROLS <span>KEYBOARD</span></div>
+        <div class="key-row"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Drive / steer</span></div>
+        <div class="key-row"><kbd>SPACE</kbd><span>Handbrake</span></div>
+        <div class="key-row"><kbd>R</kbd><span>Reset vehicle</span></div>
+        <div class="key-row"><kbd>C</kbd><span>Change camera</span></div>
+        <div class="key-row"><kbd>SHIFT</kbd><span>Extra boost</span></div>
+      </section>
+      <footer class="bottom-bar">
+        <span>FREE ROAM <b>•</b> TEST AREA 01</span>
+        <span id="fps">-- FPS</span>
+      </footer>
+      <div id="message" role="status"></div>
+    </div>
+    <div id="error" hidden></div>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
